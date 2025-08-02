@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pro E-Commerce</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Mini E-commerce🛍️</h1>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Products🛍️</a>
+    <a href="#">Cart🛒</a>
+  </nav>
+
+  <div class="products">
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/619f09kK7tL._SL1500_.jpg" alt="iPhone">
+      <h3>Apple iPhone 14</h3>
+      <p class="price">₹79,990</p>
+      <button onclick="addToCart('Apple iPhone 14', 79990)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://m.media-amazon.com/images/I/61ZRU9gnbxL._SL1500_.jpg" alt="AirPods">
+      <h3>Apple AirPods (3rd Gen)</h3>
+      <p class="price">₹17,999</p>
+      <button onclick="addToCart('Apple AirPods (3rd Gen)', 17999)">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="cart">
+    <h2>Your Cart 🛒</h2>
+    <ul id="cart-items"></ul>
+    <h3>Total: ₹<span id="total-price">0</span></h3>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
